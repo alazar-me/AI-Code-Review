@@ -18,7 +18,7 @@
 ### Edge cases & risks
 
 - the code does not handle if the order list is empty.
-- and also if all the order have status cancelled
+- and also if all the order have status "cancelled" it don't handle.
 
 ### Code quality / design issues
 
